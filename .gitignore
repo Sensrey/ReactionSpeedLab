@@ -1,0 +1,7 @@
+VIDEO_HANDOFF.md
+*.exe
+*.pdb
+*.sha256
+bin/
+obj/
+.vs/
